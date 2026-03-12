@@ -1,0 +1,248 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:15.50,0:00:16.18,Default,,0,0,0,,I see it...
+Dialogue: 0,0:00:16.58,0:00:17.62,Default,,0,0,0,,They’re on the move
+Dialogue: 0,0:00:17.70,0:00:18.94,Default,,0,0,0,,Okay, stick to the plan.
+Dialogue: 0,0:00:19.02,0:00:20.18,Default,,0,0,0,,We attack at the same time.
+Dialogue: 0,0:00:20.30,0:00:21.02,Default,,0,0,0,,Everybody ready?
+Dialogue: 0,0:00:21.14,0:00:22.02,Default,,0,0,0,,I’m ready.
+Dialogue: 0,0:00:22.10,0:00:23.06,Default,,0,0,0,,Ali?
+Dialogue: 0,0:00:23.62,0:00:24.58,Default,,0,0,0,,Ali?
+Dialogue: 0,0:00:27.46,0:00:28.58,Default,,0,0,0,,Ali! Where are you?
+Dialogue: 0,0:00:28.70,0:00:30.42,Default,,0,0,0,,Why aren’t you in position?
+Dialogue: 0,0:00:30.50,0:00:32.82,Default,,0,0,0,,Don’t worry. Let me handle this.
+Dialogue: 0,0:00:33.14,0:00:34.54,Default,,0,0,0,,Heheheheh…
+Dialogue: 0,0:00:34.62,0:00:36.22,Default,,0,0,0,,Hiyaaaaahhh!
+Dialogue: 0,0:00:36.50,0:00:37.26,Default,,0,0,0,,Huh?
+Dialogue: 0,0:00:37.38,0:00:38.34,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:00:42.54,0:00:44.50,Default,,0,0,0,,Let’s go Alicia. Plan B!
+Dialogue: 0,0:00:46.78,0:00:49.66,Default,,0,0,0,,Bros! Our pay day is here!
+Dialogue: 0,0:00:49.74,0:00:50.94,Default,,0,0,0,,Charge!
+Dialogue: 0,0:00:51.02,0:00:52.98,Default,,0,0,0,,-Woohoo...\N-Go go go...
+Dialogue: 0,0:00:58.34,0:01:01.18,Default,,0,0,0,,I give my salary\Nto my lover…
+Dialogue: 0,0:01:06.82,0:01:08.66,Default,,0,0,0,,-Oh no!\N-Whoa!
+Dialogue: 0,0:01:11.18,0:01:15.14,Default,,0,0,0,,-Grrrrrrhh! Take care of him!\N-Let’s go!
+Dialogue: 0,0:01:16.78,0:01:21.06,Default,,0,0,0,,-Wait in minute…\N-What's more... let’s attack them!
+Dialogue: 0,0:01:27.90,0:01:31.26,Default,,0,0,0,,-Ouch… ouch…\N-Ouch…
+Dialogue: 0,0:01:37.54,0:01:38.94,Default,,0,0,0,,Serve you right!
+Dialogue: 0,0:01:39.06,0:01:41.22,Default,,0,0,0,,Alicia! Cover the driver!
+Dialogue: 0,0:01:46.30,0:01:47.86,Default,,0,0,0,,Tsk! I can’t get a good shot,
+Dialogue: 0,0:01:47.94,0:01:49.38,Default,,0,0,0,,it’s too far away!
+Dialogue: 0,0:01:51.02,0:01:52.78,Default,,0,0,0,,Coming through!\NComing through!
+Dialogue: 0,0:01:57.46,0:01:58.22,Default,,0,0,0,,Is it for real?
+Dialogue: 0,0:01:58.30,0:02:00.46,Default,,0,0,0,,Hehehe…is that the\Nfastest you can go, bro?
+Dialogue: 0,0:02:06.26,0:02:07.66,Default,,0,0,0,,Want to go faster?
+Dialogue: 0,0:02:08.30,0:02:09.90,Default,,0,0,0,,I don’t want…please… please…
+Dialogue: 0,0:02:09.98,0:02:12.70,Default,,0,0,0,,please don’t do that…
+Dialogue: 0,0:02:22.98,0:02:24.02,Default,,0,0,0,,Ali!
+Dialogue: 0,0:02:24.18,0:02:25.46,Default,,0,0,0,,{\an8}Get Komeng!
+Dialogue: 0,0:02:47.02,0:02:49.10,Default,,0,0,0,,Darn! Into the water again.
+Dialogue: 0,0:02:49.18,0:02:50.54,Default,,0,0,0,,My jacket’s ruined!
+Dialogue: 0,0:02:55.78,0:02:57.34,Default,,0,0,0,,I win this time.
+Dialogue: 0,0:03:02.26,0:03:04.26,Default,,0,0,0,,It doesn’t matter who did it,
+Dialogue: 0,0:03:04.38,0:03:07.50,Default,,0,0,0,,the most important thing is\Nwe solved this mission together.
+Dialogue: 0,0:03:08.30,0:03:09.70,Default,,0,0,0,,Awww, don’t be mad.
+Dialogue: 0,0:03:09.78,0:03:11.98,Default,,0,0,0,,Come, I’ll buy you a drink.
+Dialogue: 0,0:03:22.38,0:03:23.46,Default,,0,0,0,,You want to\Ngo first?
+Dialogue: 0,0:03:24.26,0:03:25.86,Default,,0,0,0,,Just kidding!
+Dialogue: 0,0:03:41.58,0:03:42.78,Default,,0,0,0,,This machine is very\Nconvenient, isn’t it?
+Dialogue: 0,0:03:42.86,0:03:44.34,Default,,0,0,0,,We can change practically anywhere.
+Dialogue: 0,0:03:44.42,0:03:47.30,Default,,0,0,0,,Hmm. I guess our base being\Nrepaired isn’t such a bad thing.
+Dialogue: 0,0:03:47.38,0:03:49.54,Default,,0,0,0,,Uncle, when can I\Ngo to the Academy?
+Dialogue: 0,0:03:49.62,0:03:50.70,Default,,0,0,0,,I’m really looking forward to it.
+Dialogue: 0,0:03:50.78,0:03:52.22,Default,,0,0,0,,Be patient, Ali.
+Dialogue: 0,0:03:52.30,0:03:54.58,Default,,0,0,0,,MATA Academy is no walk in the park.
+Dialogue: 0,0:03:54.66,0:03:58.30,Default,,0,0,0,,That was where I received\Nthe toughest training
+Dialogue: 0,0:03:58.38,0:04:00.74,Default,,0,0,0,,I have ever been through in my life.
+Dialogue: 0,0:04:39.18,0:04:40.14,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:04:42.90,0:04:45.66,Default,,0,0,0,,Oh dear! Ali!
+Dialogue: 0,0:04:46.38,0:04:47.34,Default,,0,0,0,,Ali!
+Dialogue: 0,0:04:51.42,0:04:52.38,Default,,0,0,0,,Ali!
+Dialogue: 0,0:04:52.74,0:04:56.02,Default,,0,0,0,,For dad...
+Dialogue: 0,0:04:56.10,0:04:57.26,Default,,0,0,0,,I go to school first.
+Dialogue: 0,0:05:19.90,0:05:20.86,Default,,0,0,0,,Sorry…
+Dialogue: 0,0:05:29.34,0:05:31.78,Default,,0,0,0,,Hah! Not even a cat\Ncan get through this.
+Dialogue: 0,0:05:31.86,0:05:32.90,Default,,0,0,0,,Take that!
+Dialogue: 0,0:05:33.34,0:05:34.58,Default,,0,0,0,,He’s coming, he’s coming!
+Dialogue: 0,0:05:35.66,0:05:37.34,Default,,0,0,0,,Just you wait, Ali.
+Dialogue: 0,0:05:56.94,0:05:59.10,Default,,0,0,0,,Wow, you’re early again today!
+Dialogue: 0,0:05:59.18,0:06:00.66,Default,,0,0,0,,Power!
+Dialogue: 0,0:06:00.74,0:06:03.02,Default,,0,0,0,,When did you become\Nsuch a good student?
+Dialogue: 0,0:06:03.10,0:06:04.70,Default,,0,0,0,,Ahh, no, it’s nothing...
+Dialogue: 0,0:06:04.78,0:06:06.14,Default,,0,0,0,,Don’t play\Nwith me!
+Dialogue: 0,0:06:06.22,0:06:07.10,Default,,0,0,0,,Eh?
+Dialogue: 0,0:06:07.18,0:06:08.42,Default,,0,0,0,,She came out of nowhere.
+Dialogue: 0,0:06:09.02,0:06:11.22,Default,,0,0,0,,Your attendance is getting better.
+Dialogue: 0,0:06:11.30,0:06:14.06,Default,,0,0,0,,Not even one day late this month.
+Dialogue: 0,0:06:14.66,0:06:17.10,Default,,0,0,0,,All your homework\Ndone too, not like before
+Dialogue: 0,0:06:17.18,0:06:18.14,Default,,0,0,0,,Oh really?
+Dialogue: 0,0:06:18.22,0:06:20.70,Default,,0,0,0,,Your test results are improving too
+Dialogue: 0,0:06:21.70,0:06:23.26,Default,,0,0,0,,You’re misunderstanding me.
+Dialogue: 0,0:06:23.34,0:06:24.82,Default,,0,0,0,,I’m not praising you,
+Dialogue: 0,0:06:24.90,0:06:27.70,Default,,0,0,0,,but reminding you that\Nall this is meaningless
+Dialogue: 0,0:06:27.78,0:06:30.70,Default,,0,0,0,,if you still flunk\Nyour science subject!
+Dialogue: 0,0:06:31.06,0:06:35.42,Default,,0,0,0,,You know this is the most important\Nsubject in this SRT (science) school.
+Dialogue: 0,0:06:35.50,0:06:40.70,Default,,0,0,0,,If you fail, you have to\Nrepeat a year! Like Boy!
+Dialogue: 0,0:06:42.06,0:06:42.98,Default,,0,0,0,,Huh?
+Dialogue: 0,0:06:43.98,0:06:45.22,Default,,0,0,0,,Yes, Teacher.
+Dialogue: 0,0:06:45.38,0:06:47.02,Default,,0,0,0,,Thank you for your advice.
+Dialogue: 0,0:06:47.10,0:06:48.34,Default,,0,0,0,,Advice?
+Dialogue: 0,0:06:48.46,0:06:51.86,Default,,0,0,0,,I just can’t stand to see\Nyour face another year!
+Dialogue: 0,0:06:56.06,0:06:59.02,Default,,0,0,0,,All right, everyone.\NToday we will...
+Dialogue: 0,0:07:00.50,0:07:02.06,Default,,0,0,0,,Sorry, Mrs. Munah.
+Dialogue: 0,0:07:02.30,0:07:03.74,Default,,0,0,0,,Yes, Mr. Bidin.
+Dialogue: 0,0:07:03.82,0:07:04.82,Default,,0,0,0,,What is it?
+Dialogue: 0,0:07:09.30,0:07:14.66,Default,,0,0,0,,I have a little announcement regarding\Nthe co-curriculum activities.
+Dialogue: 0,0:07:15.42,0:07:20.58,Default,,0,0,0,,I have a list here of students who\Nhave yet to register with any clubs
+Dialogue: 0,0:07:21.98,0:07:23.74,Default,,0,0,0,,-Ali.\N-Erk!
+Dialogue: 0,0:07:25.98,0:07:27.10,Default,,0,0,0,,That’s it.
+Dialogue: 0,0:07:28.58,0:07:32.34,Default,,0,0,0,,As all the other clubs\Nare already full,
+Dialogue: 0,0:07:32.42,0:07:38.18,Default,,0,0,0,,you are automatically assigned to\Nthe Stamp Collecting Club.
+Dialogue: 0,0:07:38.26,0:07:39.34,Default,,0,0,0,,What?
+Dialogue: 0,0:07:39.82,0:07:41.46,Default,,0,0,0,,-So,\N-Teacher,
+Dialogue: 0,0:07:41.54,0:07:44.18,Default,,0,0,0,,actually I haven’t registered either.
+Dialogue: 0,0:07:45.02,0:07:46.30,Default,,0,0,0,,It’s okay.
+Dialogue: 0,0:07:46.46,0:07:50.90,Default,,0,0,0,,You’re on the exempted students list.
+Dialogue: 0,0:07:51.10,0:07:57.06,Default,,0,0,0,,So, don’t forget meet in\NRoom 52 after school today
+Dialogue: 0,0:08:04.46,0:08:06.34,Default,,0,0,0,,This is so boring,
+Dialogue: 0,0:08:06.62,0:08:09.58,Default,,0,0,0,,who still collects stamps\Nthese days anyway? Right?
+Dialogue: 0,0:08:09.66,0:08:12.22,Default,,0,0,0,,Do you think I can ask to\Nswitch to another club?
+Dialogue: 0,0:08:12.30,0:08:14.18,Default,,0,0,0,,No!
+Dialogue: 0,0:08:14.26,0:08:16.90,Default,,0,0,0,,Huh? Hehe, maybe.
+Dialogue: 0,0:08:17.06,0:08:18.18,Default,,0,0,0,,Which club are you in?
+Dialogue: 0,0:08:18.30,0:08:19.94,Default,,0,0,0,,E-Sports, of course.
+Dialogue: 0,0:08:20.02,0:08:21.86,Default,,0,0,0,,Viktor! Hurry up,
+Dialogue: 0,0:08:21.94,0:08:23.30,Default,,0,0,0,,the meeting is going to start soon!
+Dialogue: 0,0:08:23.78,0:08:25.34,Default,,0,0,0,,Okay! I have to go.
+Dialogue: 0,0:08:25.42,0:08:26.98,Default,,0,0,0,,Call me when you get home, okay?
+Dialogue: 0,0:08:27.18,0:08:28.10,Default,,0,0,0,,Okay.
+Dialogue: 0,0:08:35.58,0:08:37.90,Default,,0,0,0,,51
+Dialogue: 0,0:08:45.86,0:08:46.90,Default,,0,0,0,,Is this it?
+Dialogue: 0,0:08:54.70,0:08:56.86,Default,,0,0,0,,This looks more like a store room
+Dialogue: 0,0:09:01.02,0:09:03.06,Default,,0,0,0,,Eh? Alicia?
+Dialogue: 0,0:09:03.18,0:09:04.30,Default,,0,0,0,,What are you doing here?
+Dialogue: 0,0:09:07.90,0:09:11.06,Default,,0,0,0,,You’re a member of the\NStamp Collecting Club too?
+Dialogue: 0,0:09:11.30,0:09:13.62,Default,,0,0,0,,Seriously? You still don’t see it?
+Dialogue: 0,0:09:13.70,0:09:14.66,Default,,0,0,0,,What?
+Dialogue: 0,0:09:15.90,0:09:18.18,Default,,0,0,0,,There is no Stamp Collecting Club!
+Dialogue: 0,0:09:18.66,0:09:19.78,Default,,0,0,0,,Then what are\Nwe doing here?
+Dialogue: 0,0:09:19.86,0:09:21.98,Default,,0,0,0,,Ah, both of you are here.
+Dialogue: 0,0:09:22.14,0:09:23.06,Default,,0,0,0,,Good.
+Dialogue: 0,0:09:23.18,0:09:25.42,Default,,0,0,0,,Teacher, I’d like to ask for a change…
+Dialogue: 0,0:09:39.70,0:09:41.18,Default,,0,0,0,,Put it in here.
+Dialogue: 0,0:09:52.70,0:09:54.46,Default,,0,0,0,,You, too?
+Dialogue: 0,0:09:54.62,0:09:56.42,Default,,0,0,0,,That’s your ID card.
+Dialogue: 0,0:09:56.50,0:09:58.06,Default,,0,0,0,,Don’t lose it.
+Dialogue: 0,0:09:58.38,0:10:00.74,Default,,0,0,0,,ID? What’s this ID for?
+Dialogue: 0,0:10:00.94,0:10:02.30,Default,,0,0,0,,Where are\Nwe going?
+Dialogue: 0,0:10:02.54,0:10:06.78,Default,,0,0,0,,MATA Training Academy
+Dialogue: 0,0:10:12.02,0:10:13.18,Default,,0,0,0,,Ready?
+Dialogue: 0,0:10:13.30,0:10:14.30,Default,,0,0,0,,Ready!
+Dialogue: 0,0:10:19.50,0:10:20.82,Default,,0,0,0,,This is the best!
+Dialogue: 0,0:10:20.94,0:10:22.86,Default,,0,0,0,,Mr. Bidin, since\Nwhen have you...
+Dialogue: 0,0:10:22.94,0:10:25.02,Default,,0,0,0,,Ah, tut-tut.
+Dialogue: 0,0:10:26.78,0:10:27.66,Default,,0,0,0,,Karya.
+Dialogue: 0,0:10:27.94,0:10:29.22,Default,,0,0,0,,Agent Karya.
+Dialogue: 0,0:10:32.46,0:10:34.86,Default,,0,0,0,,Oh. Hehe...
+Dialogue: 0,0:10:34.94,0:10:36.50,Default,,0,0,0,,how long have you been with MATA?
+Dialogue: 0,0:10:36.58,0:10:40.18,Default,,0,0,0,,Since MATA first launched the\NYoung Agent Programme.
+Dialogue: 0,0:10:40.62,0:10:46.66,Default,,0,0,0,,My task is to identify students\Nwith potential in Cyberaya.
+Dialogue: 0,0:10:47.42,0:10:51.22,Default,,0,0,0,,So all this while,\Nyou knew we were agents?
+Dialogue: 0,0:10:51.34,0:10:53.90,Default,,0,0,0,,Perhaps, whole school already\Nknows you are the agent...
+Dialogue: 0,0:10:54.06,0:10:58.38,Default,,0,0,0,,Who do you think creates your cover\Neach time you’re needed for a mission?
+Dialogue: 0,0:10:58.46,0:11:00.02,Default,,0,0,0,,Attention all students!
+Dialogue: 0,0:11:00.10,0:11:03.62,Default,,0,0,0,,School has been\Ncancelled today due to...
+Dialogue: 0,0:11:03.70,0:11:04.62,Default,,0,0,0,,the haze.
+Dialogue: 0,0:11:04.70,0:11:06.58,Default,,0,0,0,,So everyone can go home.
+Dialogue: 0,0:11:09.30,0:11:12.50,Default,,0,0,0,,All teachers are requested\Nto meet at the common room now to...
+Dialogue: 0,0:11:12.58,0:11:15.70,Default,,0,0,0,,discuss the caning ban issue
+Dialogue: 0,0:11:17.18,0:11:19.26,Default,,0,0,0,,This is a fire drill.
+Dialogue: 0,0:11:19.34,0:11:21.50,Default,,0,0,0,,All teachers and\Nstudents are required to
+Dialogue: 0,0:11:21.58,0:11:24.02,Default,,0,0,0,,assemble at the designated\Narea immediately!
+Dialogue: 0,0:11:24.34,0:11:26.78,Default,,0,0,0,,Ooh, now I get it.
+Dialogue: 0,0:11:31.22,0:11:32.30,Default,,0,0,0,,Ready?
+Dialogue: 0,0:11:40.70,0:11:41.74,Default,,0,0,0,,Comot!
+Dialogue: 0,0:11:41.86,0:11:43.58,Default,,0,0,0,,There you are!
+Dialogue: 0,0:11:44.66,0:11:45.78,Default,,0,0,0,,Are you coming too, Uncle?
+Dialogue: 0,0:11:45.86,0:11:49.54,Default,,0,0,0,,Of course. I wouldn’t want\Nto miss your first day.
+Dialogue: 0,0:11:49.66,0:11:53.42,Default,,0,0,0,,Anyway, who knows,\Nin case you cry or...
+Dialogue: 0,0:11:53.50,0:11:56.74,Default,,0,0,0,,Come quickly, they are all waiting.
+Dialogue: 0,0:11:56.82,0:11:58.10,Default,,0,0,0,,Who?
+Dialogue: 0,0:11:58.22,0:11:59.74,Default,,0,0,0,,The other students.
+Dialogue: 0,0:11:59.86,0:12:02.82,Default,,0,0,0,,They can’t wait to meet the new recruit.
+Dialogue: 0,0:12:15.22,0:12:16.30,Default,,0,0,0,,Ready?
+Dialogue: 0,0:12:16.38,0:12:17.58,Default,,0,0,0,,How many times do...
+Dialogue: 0,0:12:57.30,0:12:59.38,Default,,0,0,0,,Agent Karya, where are we going?
+Dialogue: 0,0:12:59.66,0:13:04.14,Default,,0,0,0,,MATA Academy is located on an\Nisland not too far from here.
+Dialogue: 0,0:13:04.66,0:13:07.26,Default,,0,0,0,,Eh? There are no islands\Naround Cyberaya?
+Dialogue: 0,0:13:09.54,0:13:10.82,Default,,0,0,0,,A top secret island...
+Dialogue: 0,0:13:11.18,0:13:13.14,Default,,0,0,0,,that doesn’t exist on any map.
+Dialogue: 0,0:13:45.66,0:13:49.66,Default,,0,0,0,,Now, get ready for\Nsomething spectacular!
+Dialogue: 0,0:13:56.26,0:13:57.22,Default,,0,0,0,,What?
+Dialogue: 0,0:13:57.74,0:13:58.62,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:03.66,0:14:05.46,Default,,0,0,0,,What happened?
+Dialogue: 0,0:14:07.14,0:14:09.58,Default,,0,0,0,,Who dares to attack this place?
+Dialogue: 0,0:14:09.82,0:14:12.54,Default,,0,0,0,,Bakar, take them to the Arena.
+Dialogue: 0,0:14:12.66,0:14:14.18,Default,,0,0,0,,I’ll survey the situation.
+Dialogue: 0,0:14:14.26,0:14:15.74,Default,,0,0,0,,Okay! Let’s go!
+Dialogue: 0,0:14:23.66,0:14:25.42,Default,,0,0,0,,What are we going\Nto do now, Uncle?
+Dialogue: 0,0:14:25.50,0:14:27.58,Default,,0,0,0,,We’ll go to the Arena,\Nat the end of this building.
+Dialogue: 0,0:14:27.70,0:14:30.10,Default,,0,0,0,,That’s the assembly point\Nduring any emergency.
+Dialogue: 0,0:14:30.66,0:14:33.46,Default,,0,0,0,,So, that’s supposed\Nto be the safest place?
+Dialogue: 0,0:14:33.54,0:14:36.46,Default,,0,0,0,,I don’t know. This place has\Nnever been breached before.
+Dialogue: 0,0:14:36.54,0:14:39.42,Default,,0,0,0,,Really? Then, why the attack today?
+Dialogue: 0,0:14:39.54,0:14:43.10,Default,,0,0,0,,Maybe their prime target\Nis not the Academy, but…
+Dialogue: 0,0:14:43.66,0:14:45.42,Default,,0,0,0,,They want IRIS?
+Dialogue: 0,0:14:49.34,0:14:51.06,Default,,0,0,0,,Uncle, watch out!
+Dialogue: 0,0:14:57.34,0:14:58.46,Default,,0,0,0,,Uncle!
+Dialogue: 0,0:15:02.70,0:15:04.14,Default,,0,0,0,,What’s wrong, Comot?
+Dialogue: 0,0:15:16.14,0:15:18.34,Default,,0,0,0,,Who are you? What do you want?
+Dialogue: 0,0:15:28.50,0:15:29.98,Default,,0,0,0,,Ali, run!
+Dialogue: 0,0:15:30.06,0:15:32.22,Default,,0,0,0,,No! We have to beat him first.
+Dialogue: 0,0:15:32.30,0:15:33.50,Default,,0,0,0,,He’s much stronger than we are.
+Dialogue: 0,0:15:33.58,0:15:35.02,Default,,0,0,0,,We have to protect IRIS.
+Dialogue: 0,0:15:35.10,0:15:37.10,Default,,0,0,0,,I can find his weakness.
+Dialogue: 0,0:15:46.58,0:15:48.30,Default,,0,0,0,,Ali, what’s wrong?
+Dialogue: 0,0:15:51.46,0:15:52.58,Default,,0,0,0,,Ali!
+Dialogue: 0,0:16:03.70,0:16:04.66,Default,,0,0,0,,Ali!
+Dialogue: 0,0:16:18.54,0:16:20.10,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:16:20.34,0:16:21.78,Default,,0,0,0,,What’s wrong with you?
+Dialogue: 0,0:16:21.86,0:16:24.10,Default,,0,0,0,,What’s wrong with you?\NEeeeee!
+Dialogue: 0,0:16:24.34,0:16:26.54,Default,,0,0,0,,Eh, where’s the bad guy?
+Dialogue: 0,0:16:28.22,0:16:29.34,Default,,0,0,0,,Where’s Comot?
+Dialogue: 0,0:16:52.38,0:16:53.58,Default,,0,0,0,,Comot!
+Dialogue: 0,0:17:00.86,0:17:02.22,Default,,0,0,0,,Comot!
+Dialogue: 0,0:17:19.10,0:17:20.42,Default,,0,0,0,,I've got you now!
+Dialogue: 0,0:17:36.10,0:17:37.54,Default,,0,0,0,,Ali! Move!
+Dialogue: 0,0:17:39.06,0:17:41.06,Default,,0,0,0,,No! He’s mine!
+Dialogue: 0,0:17:55.90,0:17:56.90,Default,,0,0,0,,Uncle?
+Dialogue: 0,0:18:00.02,0:18:01.62,Default,,0,0,0,,Yes! Well done, Ali!
+Dialogue: 0,0:18:13.50,0:18:14.86,Default,,0,0,0,,What’s all this?
+Dialogue: 0,0:18:14.94,0:18:18.74,Default,,0,0,0,,No one has ever succeeded\Nin the first day test, until now.
+Dialogue: 0,0:18:18.82,0:18:21.26,Default,,0,0,0,,Both of you have set a new record!
+Dialogue: 0,0:18:22.58,0:18:26.54,Default,,0,0,0,,Ahh. My mistake. I shouldn't\Nhave played around.
+Dialogue: 0,0:18:26.78,0:18:28.54,Default,,0,0,0,,Haha, serves you right.
+Dialogue: 0,0:18:28.62,0:18:30.34,Default,,0,0,0,,I told you they are superb.
+Dialogue: 0,0:18:30.42,0:18:31.98,Default,,0,0,0,,This is my nephew we’re talking about!
+Dialogue: 0,0:18:35.06,0:18:36.94,Default,,0,0,0,,Comot! You’re safe!
+Dialogue: 0,0:18:37.30,0:18:39.38,Default,,0,0,0,,Ali. Alicia.
+Dialogue: 0,0:18:39.86,0:18:42.86,Default,,0,0,0,,Welcome to MATA Academy.
+Dialogue: 0,0:18:43.62,0:18:46.02,Default,,0,0,0,,Please, join us.
+Dialogue: 0,0:18:46.22,0:18:48.38,Default,,0,0,0,,Come on. Let’s meet the rest.
+Dialogue: 0,0:19:09.74,0:19:10.70,Default,,0,0,0,,Done.
+Dialogue: 0,0:19:39.58,0:19:41.02,Default,,0,0,0,,Cinco...
+Dialogue: 0,0:19:42.38,0:19:44.26,Default,,0,0,0,,call all the others.
+Dialogue: 0,0:19:45.26,0:19:46.58,Default,,0,0,0,,All of them?
+Dialogue: 0,0:19:50.22,0:19:51.86,Default,,0,0,0,,Everyone.
